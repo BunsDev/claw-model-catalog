@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797323738804,
+  "generatedAt": 1797338331608,
   "minVersion": "2026.7.0",
   "pricing": {
     "alibaba/deepseek-v4-flash-0731": {
@@ -10849,8 +10849,8 @@
     },
     "cloudflare-ai-gateway/openrouter/~deepseek/deepseek-flash-latest": {
       "cacheRead": 0.003,
-      "input": 0.018,
-      "output": 0.19999999999999998
+      "input": 0.15,
+      "output": 0.6
     },
     "cloudflare-ai-gateway/openrouter/~deepseek/deepseek-flash-latest:tee": {
       "cacheRead": 0.006,
@@ -11539,8 +11539,8 @@
     },
     "cloudflare-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1214": {
       "cacheRead": 0.003,
-      "input": 0.018,
-      "output": 0.19999999999999998
+      "input": 0.15,
+      "output": 0.6
     },
     "cloudflare-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.002,
@@ -12236,9 +12236,9 @@
       "output": 0.39999999999999997
     },
     "cloudflare-ai-gateway/openrouter/nvidia/nemotron-3-ultra-550b-a55b": {
-      "cacheRead": 0.06,
-      "input": 0.3,
-      "output": 1.2
+      "cacheRead": 0.09999999999999999,
+      "input": 0.5,
+      "output": 2.2
     },
     "cloudflare-ai-gateway/openrouter/nvidia/nemotron-3.5-lightning": {
       "cacheRead": 0.006,
@@ -14074,9 +14074,9 @@
       "output": 2.43
     },
     "cloudflare-ai-gateway/openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.108,
-      "input": 0.12,
-      "output": 0.8999999999999999
+      "cacheRead": 0.105,
+      "input": 0.117,
+      "output": 0.878
     },
     "cloudflare-ai-gateway/openrouter/qwen/qwen3.6-flash": {
       "cacheWrite": 0.234375,
@@ -14751,9 +14751,9 @@
       "output": 0.8999999999999999
     },
     "cloudflare-ai-gateway/openrouter/z-ai/glm-4.7": {
-      "cacheRead": 0.11,
-      "input": 0.6,
-      "output": 2.2
+      "cacheRead": 0.08,
+      "input": 0.39999999999999997,
+      "output": 1.75
     },
     "cloudflare-ai-gateway/openrouter/z-ai/glm-4.7-flash": {
       "input": 0.060500000000000005,
@@ -29795,8 +29795,8 @@
     },
     "kilocode/openrouter/~deepseek/deepseek-flash-latest": {
       "cacheRead": 0.003,
-      "input": 0.018,
-      "output": 0.19999999999999998
+      "input": 0.15,
+      "output": 0.6
     },
     "kilocode/openrouter/~deepseek/deepseek-flash-latest:tee": {
       "cacheRead": 0.006,
@@ -30485,8 +30485,8 @@
     },
     "kilocode/openrouter/deepseek/deepseek-v4.1-flash-1214": {
       "cacheRead": 0.003,
-      "input": 0.018,
-      "output": 0.19999999999999998
+      "input": 0.15,
+      "output": 0.6
     },
     "kilocode/openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.002,
@@ -31182,9 +31182,9 @@
       "output": 0.39999999999999997
     },
     "kilocode/openrouter/nvidia/nemotron-3-ultra-550b-a55b": {
-      "cacheRead": 0.06,
-      "input": 0.3,
-      "output": 1.2
+      "cacheRead": 0.09999999999999999,
+      "input": 0.5,
+      "output": 2.2
     },
     "kilocode/openrouter/nvidia/nemotron-3.5-lightning": {
       "cacheRead": 0.006,
@@ -33020,9 +33020,9 @@
       "output": 2.43
     },
     "kilocode/openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.108,
-      "input": 0.12,
-      "output": 0.8999999999999999
+      "cacheRead": 0.105,
+      "input": 0.117,
+      "output": 0.878
     },
     "kilocode/openrouter/qwen/qwen3.6-flash": {
       "cacheWrite": 0.234375,
@@ -33697,9 +33697,9 @@
       "output": 0.8999999999999999
     },
     "kilocode/openrouter/z-ai/glm-4.7": {
-      "cacheRead": 0.11,
-      "input": 0.6,
-      "output": 2.2
+      "cacheRead": 0.08,
+      "input": 0.39999999999999997,
+      "output": 1.75
     },
     "kilocode/openrouter/z-ai/glm-4.7-flash": {
       "input": 0.060500000000000005,
@@ -40335,8 +40335,8 @@
     },
     "openrouter/~deepseek/deepseek-flash-latest": {
       "cacheRead": 0.003,
-      "input": 0.018,
-      "output": 0.19999999999999998
+      "input": 0.15,
+      "output": 0.6
     },
     "openrouter/~deepseek/deepseek-flash-latest:tee": {
       "cacheRead": 0.006,
@@ -41025,8 +41025,8 @@
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214": {
       "cacheRead": 0.003,
-      "input": 0.018,
-      "output": 0.19999999999999998
+      "input": 0.15,
+      "output": 0.6
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.002,
@@ -41722,9 +41722,9 @@
       "output": 0.39999999999999997
     },
     "openrouter/nvidia/nemotron-3-ultra-550b-a55b": {
-      "cacheRead": 0.06,
-      "input": 0.3,
-      "output": 1.2
+      "cacheRead": 0.09999999999999999,
+      "input": 0.5,
+      "output": 2.2
     },
     "openrouter/nvidia/nemotron-3.5-lightning": {
       "cacheRead": 0.006,
@@ -43560,9 +43560,9 @@
       "output": 2.43
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.108,
-      "input": 0.12,
-      "output": 0.8999999999999999
+      "cacheRead": 0.105,
+      "input": 0.117,
+      "output": 0.878
     },
     "openrouter/qwen/qwen3.6-flash": {
       "cacheWrite": 0.234375,
@@ -44237,9 +44237,9 @@
       "output": 0.8999999999999999
     },
     "openrouter/z-ai/glm-4.7": {
-      "cacheRead": 0.11,
-      "input": 0.6,
-      "output": 2.2
+      "cacheRead": 0.08,
+      "input": 0.39999999999999997,
+      "output": 1.75
     },
     "openrouter/z-ai/glm-4.7-flash": {
       "input": 0.060500000000000005,
@@ -55242,8 +55242,8 @@
     },
     "vercel-ai-gateway/openrouter/~deepseek/deepseek-flash-latest": {
       "cacheRead": 0.003,
-      "input": 0.018,
-      "output": 0.19999999999999998
+      "input": 0.15,
+      "output": 0.6
     },
     "vercel-ai-gateway/openrouter/~deepseek/deepseek-flash-latest:tee": {
       "cacheRead": 0.006,
@@ -55932,8 +55932,8 @@
     },
     "vercel-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1214": {
       "cacheRead": 0.003,
-      "input": 0.018,
-      "output": 0.19999999999999998
+      "input": 0.15,
+      "output": 0.6
     },
     "vercel-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.002,
@@ -56629,9 +56629,9 @@
       "output": 0.39999999999999997
     },
     "vercel-ai-gateway/openrouter/nvidia/nemotron-3-ultra-550b-a55b": {
-      "cacheRead": 0.06,
-      "input": 0.3,
-      "output": 1.2
+      "cacheRead": 0.09999999999999999,
+      "input": 0.5,
+      "output": 2.2
     },
     "vercel-ai-gateway/openrouter/nvidia/nemotron-3.5-lightning": {
       "cacheRead": 0.006,
@@ -58467,9 +58467,9 @@
       "output": 2.43
     },
     "vercel-ai-gateway/openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.108,
-      "input": 0.12,
-      "output": 0.8999999999999999
+      "cacheRead": 0.105,
+      "input": 0.117,
+      "output": 0.878
     },
     "vercel-ai-gateway/openrouter/qwen/qwen3.6-flash": {
       "cacheWrite": 0.234375,
@@ -59144,9 +59144,9 @@
       "output": 0.8999999999999999
     },
     "vercel-ai-gateway/openrouter/z-ai/glm-4.7": {
-      "cacheRead": 0.11,
-      "input": 0.6,
-      "output": 2.2
+      "cacheRead": 0.08,
+      "input": 0.39999999999999997,
+      "output": 1.75
     },
     "vercel-ai-gateway/openrouter/z-ai/glm-4.7-flash": {
       "input": 0.060500000000000005,
@@ -70554,7 +70554,9 @@
           ],
           "maxTokens": 128000,
           "name": "Anthropic: Claude Fable 5.2 (Fast)",
-          "reasoning": true
+          "reasoning": true,
+          "status": "deprecated",
+          "statusReason": "kilocode no longer lists this model in its public model inventory."
         },
         {
           "contextWindow": 200000,
@@ -70752,7 +70754,9 @@
           ],
           "maxTokens": 128000,
           "name": "Anthropic: Claude Opus 4.8 (Fast)",
-          "reasoning": true
+          "reasoning": true,
+          "status": "deprecated",
+          "statusReason": "kilocode no longer lists this model in its public model inventory."
         },
         {
           "contextWindow": 1000000,
@@ -70788,7 +70792,9 @@
           ],
           "maxTokens": 128000,
           "name": "Anthropic: Claude Opus 5 (Fast)",
-          "reasoning": true
+          "reasoning": true,
+          "status": "deprecated",
+          "statusReason": "kilocode no longer lists this model in its public model inventory."
         },
         {
           "contextWindow": 1000000,
@@ -70824,7 +70830,9 @@
           ],
           "maxTokens": 128000,
           "name": "Anthropic: Claude Opus 5.5 (Fast)",
-          "reasoning": true
+          "reasoning": true,
+          "status": "deprecated",
+          "statusReason": "kilocode no longer lists this model in its public model inventory."
         },
         {
           "contextWindow": 1000000,
@@ -75645,7 +75653,9 @@
           ],
           "maxTokens": 131072,
           "name": "Reflection: Beam 1.0 Contributor",
-          "reasoning": true
+          "reasoning": true,
+          "status": "deprecated",
+          "statusReason": "kilocode no longer lists this model in its public model inventory."
         },
         {
           "contextWindow": 16384,
@@ -79133,7 +79143,9 @@
           ],
           "maxTokens": 262144,
           "name": "Mistral Large 4",
-          "reasoning": true
+          "reasoning": true,
+          "status": "deprecated",
+          "statusReason": "nvidia no longer lists this model in its public model inventory."
         },
         {
           "compat": {
@@ -94021,5 +94033,5 @@
     }
   },
   "schemaVersion": 1,
-  "sourceCommit": "f3b876020c1aae62a79ea59e2678587c1f13b667"
+  "sourceCommit": "f9dc7f297552a599634a9fc3f477f72556e465be"
 }

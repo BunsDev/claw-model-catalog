@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797668803988,
+  "generatedAt": 1797683317802,
   "models": [
     {
       "id": "abliterated-model",
@@ -42633,9 +42633,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.018,
-      "input": 0.034,
-      "output": 0.75,
+      "cacheRead": 0.003,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest:tee": {
@@ -43425,15 +43425,14 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214": {
-      "cacheRead": 0.018,
-      "input": 0.034,
-      "output": 0.75,
+      "cacheRead": 0.003,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
-      "cacheRead": 0.002,
-      "input": 0.048,
-      "output": 0.19,
+      "input": 0.049999999999999996,
+      "output": 0.15,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -46178,9 +46177,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.0765,
-      "input": 0.08499999999999999,
-      "output": 0.125,
+      "cacheRead": 0.068,
+      "input": 0.075,
+      "output": 0.111,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -48670,7 +48669,7 @@
     }
   },
   "schemaVersion": 3,
-  "sourceCommit": "4ff6f79f34d70252cb174dd1a3a88010a4015fbf",
+  "sourceCommit": "79d1da5412865bc965461e0205c27959255c2909",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -58477,9 +58476,9 @@
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.018,
-      "input": 0.034,
-      "output": 0.75,
+      "cacheRead": 0.003,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/~deepseek/deepseek-flash-latest:tee": {
@@ -59269,15 +59268,14 @@
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214": {
-      "cacheRead": 0.018,
-      "input": 0.034,
-      "output": 0.75,
+      "cacheRead": 0.003,
+      "input": 0.15,
+      "output": 0.6,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
-      "cacheRead": 0.002,
-      "input": 0.048,
-      "output": 0.19,
+      "input": 0.049999999999999996,
+      "output": 0.15,
       "source": "openRouter"
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -62022,9 +62020,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.0765,
-      "input": 0.08499999999999999,
-      "output": 0.125,
+      "cacheRead": 0.068,
+      "input": 0.075,
+      "output": 0.111,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {

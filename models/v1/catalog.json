@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797654440085,
+  "generatedAt": 1797668803988,
   "minVersion": "2026.7.0",
   "pricing": {
     "alibaba/deepseek-v4-flash-0731": {
@@ -2588,6 +2588,11 @@
           ]
         }
       ]
+    },
+    "chutes/sn120/SN120-I-9B-TEE": {
+      "cacheRead": 0.0030599999999999994,
+      "input": 0.0306,
+      "output": 0.1223
     },
     "cloudflare-ai-gateway/alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -8025,9 +8030,9 @@
       "output": 0.95
     },
     "cloudflare-ai-gateway/huggingface/deepseek-ai/DeepSeek-V3.2": {
-      "cacheRead": 0.07,
-      "input": 0.63,
-      "output": 1.12
+      "cacheRead": 0.13,
+      "input": 0.26,
+      "output": 0.38
     },
     "cloudflare-ai-gateway/huggingface/deepseek-ai/DeepSeek-V4-Flash": {
       "cacheRead": 0.014,
@@ -8368,9 +8373,9 @@
       "output": 3
     },
     "cloudflare-ai-gateway/huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.0765,
-      "input": 0.085,
-      "output": 0.125
+      "cacheRead": 0.054,
+      "input": 0.06,
+      "output": 0.088
     },
     "cloudflare-ai-gateway/huggingface/Qwen/Qwen3.6-27B": {
       "input": 0.32,
@@ -10965,9 +10970,9 @@
       "output": 10
     },
     "cloudflare-ai-gateway/openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.0135,
+      "cacheRead": 0.018,
       "input": 0.034,
-      "output": 0.6
+      "output": 0.75
     },
     "cloudflare-ai-gateway/openrouter/~deepseek/deepseek-flash-latest:tee": {
       "cacheRead": 0.077,
@@ -11660,9 +11665,9 @@
       "output": 1.2
     },
     "cloudflare-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1214": {
-      "cacheRead": 0.0135,
+      "cacheRead": 0.018,
       "input": 0.034,
-      "output": 0.6
+      "output": 0.75
     },
     "cloudflare-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.002,
@@ -12001,9 +12006,8 @@
       "output": 0.15
     },
     "cloudflare-ai-gateway/openrouter/google/gemma-3-27b-it": {
-      "cacheRead": 0.04,
       "input": 0.08,
-      "output": 0.44999999999999996
+      "output": 0.16
     },
     "cloudflare-ai-gateway/openrouter/google/gemma-3-4b-it": {
       "input": 0.049999999999999996,
@@ -12131,6 +12135,11 @@
       "cacheRead": 0.002,
       "input": 0.07,
       "output": 0.35
+    },
+    "cloudflare-ai-gateway/openrouter/meta/muse-glimmer-1.5": {
+      "cacheRead": 0.04,
+      "input": 0.3,
+      "output": 1.2
     },
     "cloudflare-ai-gateway/openrouter/meta/muse-glimmer-30b": {
       "cacheRead": 0.04,
@@ -14221,9 +14230,9 @@
       "output": 3.04
     },
     "cloudflare-ai-gateway/openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.09999999999999999,
-      "input": 0.111,
-      "output": 0.8350000000000001
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999
     },
     "cloudflare-ai-gateway/openrouter/qwen/qwen3.6-flash": {
       "cacheWrite": 0.234375,
@@ -14400,6 +14409,11 @@
     "cloudflare-ai-gateway/openrouter/qwen/qwen4-35b-a3b": {
       "input": 0.02,
       "output": 0.15
+    },
+    "cloudflare-ai-gateway/openrouter/qwen/qwen4-35b-a3b:batch": {
+      "cacheRead": 0.002,
+      "input": 0.03,
+      "output": 0.18
     },
     "cloudflare-ai-gateway/openrouter/qwen/qwen4-35b-a3b:tee": {
       "cacheRead": 0.00145,
@@ -21869,9 +21883,9 @@
       "output": 1.75875
     },
     "huggingface/deepseek-ai/DeepSeek-V3.2": {
-      "cacheRead": 0.07,
-      "input": 0.63,
-      "output": 1.12
+      "cacheRead": 0.13,
+      "input": 0.26,
+      "output": 0.38
     },
     "huggingface/deepseek-ai/DeepSeek-V4-Flash": {
       "cacheRead": 0.014,
@@ -22207,9 +22221,9 @@
       "output": 3
     },
     "huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.0765,
-      "input": 0.085,
-      "output": 0.125
+      "cacheRead": 0.054,
+      "input": 0.06,
+      "output": 0.088
     },
     "huggingface/Qwen/Qwen3.6-27B": {
       "input": 0.32,
@@ -27661,9 +27675,9 @@
       "output": 0.95
     },
     "kilocode/huggingface/deepseek-ai/DeepSeek-V3.2": {
-      "cacheRead": 0.07,
-      "input": 0.63,
-      "output": 1.12
+      "cacheRead": 0.13,
+      "input": 0.26,
+      "output": 0.38
     },
     "kilocode/huggingface/deepseek-ai/DeepSeek-V4-Flash": {
       "cacheRead": 0.014,
@@ -28004,9 +28018,9 @@
       "output": 3
     },
     "kilocode/huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.0765,
-      "input": 0.085,
-      "output": 0.125
+      "cacheRead": 0.054,
+      "input": 0.06,
+      "output": 0.088
     },
     "kilocode/huggingface/Qwen/Qwen3.6-27B": {
       "input": 0.32,
@@ -30138,9 +30152,9 @@
       "output": 10
     },
     "kilocode/openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.0135,
+      "cacheRead": 0.018,
       "input": 0.034,
-      "output": 0.6
+      "output": 0.75
     },
     "kilocode/openrouter/~deepseek/deepseek-flash-latest:tee": {
       "cacheRead": 0.077,
@@ -30833,9 +30847,9 @@
       "output": 1.2
     },
     "kilocode/openrouter/deepseek/deepseek-v4.1-flash-1214": {
-      "cacheRead": 0.0135,
+      "cacheRead": 0.018,
       "input": 0.034,
-      "output": 0.6
+      "output": 0.75
     },
     "kilocode/openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.002,
@@ -31174,9 +31188,8 @@
       "output": 0.15
     },
     "kilocode/openrouter/google/gemma-3-27b-it": {
-      "cacheRead": 0.04,
       "input": 0.08,
-      "output": 0.44999999999999996
+      "output": 0.16
     },
     "kilocode/openrouter/google/gemma-3-4b-it": {
       "input": 0.049999999999999996,
@@ -31304,6 +31317,11 @@
       "cacheRead": 0.002,
       "input": 0.07,
       "output": 0.35
+    },
+    "kilocode/openrouter/meta/muse-glimmer-1.5": {
+      "cacheRead": 0.04,
+      "input": 0.3,
+      "output": 1.2
     },
     "kilocode/openrouter/meta/muse-glimmer-30b": {
       "cacheRead": 0.04,
@@ -33394,9 +33412,9 @@
       "output": 3.04
     },
     "kilocode/openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.09999999999999999,
-      "input": 0.111,
-      "output": 0.8350000000000001
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999
     },
     "kilocode/openrouter/qwen/qwen3.6-flash": {
       "cacheWrite": 0.234375,
@@ -33573,6 +33591,11 @@
     "kilocode/openrouter/qwen/qwen4-35b-a3b": {
       "input": 0.02,
       "output": 0.15
+    },
+    "kilocode/openrouter/qwen/qwen4-35b-a3b:batch": {
+      "cacheRead": 0.002,
+      "input": 0.03,
+      "output": 0.18
     },
     "kilocode/openrouter/qwen/qwen4-35b-a3b:tee": {
       "cacheRead": 0.00145,
@@ -34838,9 +34861,9 @@
       ]
     },
     "kilocode/qwen/qwen3.5-9b": {
-      "cacheRead": 0.054,
-      "input": 0.06,
-      "output": 0.088
+      "cacheRead": 0.047,
+      "input": 0.053,
+      "output": 0.077
     },
     "kilocode/qwen/qwen3.5-omni-flash": {
       "input": 0.4,
@@ -40021,6 +40044,11 @@
       "input": 0.56,
       "output": 1.76
     },
+    "opencode/glm-5.3-fast": {
+      "cacheRead": 0.52,
+      "input": 2.8,
+      "output": 8.8
+    },
     "opencode/glm-5.3-flash": {
       "cacheRead": 0.03,
       "input": 0.15,
@@ -40537,6 +40565,12 @@
       "input": 2,
       "output": 10
     },
+    "opencode/kimi-k3.1-pro-fast": {
+      "cacheRead": 0.4,
+      "cacheWrite": 4,
+      "input": 4,
+      "output": 20
+    },
     "opencode/laguna-s-2.1-free": {
       "input": 0,
       "output": 0
@@ -40839,9 +40873,9 @@
       "output": 10
     },
     "openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.0135,
+      "cacheRead": 0.018,
       "input": 0.034,
-      "output": 0.6
+      "output": 0.75
     },
     "openrouter/~deepseek/deepseek-flash-latest:tee": {
       "cacheRead": 0.077,
@@ -41534,9 +41568,9 @@
       "output": 1.2
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214": {
-      "cacheRead": 0.0135,
+      "cacheRead": 0.018,
       "input": 0.034,
-      "output": 0.6
+      "output": 0.75
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.002,
@@ -41875,9 +41909,8 @@
       "output": 0.15
     },
     "openrouter/google/gemma-3-27b-it": {
-      "cacheRead": 0.04,
       "input": 0.08,
-      "output": 0.44999999999999996
+      "output": 0.16
     },
     "openrouter/google/gemma-3-4b-it": {
       "input": 0.049999999999999996,
@@ -42005,6 +42038,11 @@
       "cacheRead": 0.002,
       "input": 0.07,
       "output": 0.35
+    },
+    "openrouter/meta/muse-glimmer-1.5": {
+      "cacheRead": 0.04,
+      "input": 0.3,
+      "output": 1.2
     },
     "openrouter/meta/muse-glimmer-30b": {
       "cacheRead": 0.04,
@@ -44095,9 +44133,9 @@
       "output": 3.04
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.09999999999999999,
-      "input": 0.111,
-      "output": 0.8350000000000001
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999
     },
     "openrouter/qwen/qwen3.6-flash": {
       "cacheWrite": 0.234375,
@@ -44274,6 +44312,11 @@
     "openrouter/qwen/qwen4-35b-a3b": {
       "input": 0.02,
       "output": 0.15
+    },
+    "openrouter/qwen/qwen4-35b-a3b:batch": {
+      "cacheRead": 0.002,
+      "input": 0.03,
+      "output": 0.18
     },
     "openrouter/qwen/qwen4-35b-a3b:tee": {
       "cacheRead": 0.00145,
@@ -53382,9 +53425,9 @@
       "output": 0.95
     },
     "vercel-ai-gateway/huggingface/deepseek-ai/DeepSeek-V3.2": {
-      "cacheRead": 0.07,
-      "input": 0.63,
-      "output": 1.12
+      "cacheRead": 0.13,
+      "input": 0.26,
+      "output": 0.38
     },
     "vercel-ai-gateway/huggingface/deepseek-ai/DeepSeek-V4-Flash": {
       "cacheRead": 0.014,
@@ -53725,9 +53768,9 @@
       "output": 3
     },
     "vercel-ai-gateway/huggingface/Qwen/Qwen3.5-9B": {
-      "cacheRead": 0.0765,
-      "input": 0.085,
-      "output": 0.125
+      "cacheRead": 0.054,
+      "input": 0.06,
+      "output": 0.088
     },
     "vercel-ai-gateway/huggingface/Qwen/Qwen3.6-27B": {
       "input": 0.32,
@@ -55865,9 +55908,9 @@
       "output": 10
     },
     "vercel-ai-gateway/openrouter/~deepseek/deepseek-flash-latest": {
-      "cacheRead": 0.0135,
+      "cacheRead": 0.018,
       "input": 0.034,
-      "output": 0.6
+      "output": 0.75
     },
     "vercel-ai-gateway/openrouter/~deepseek/deepseek-flash-latest:tee": {
       "cacheRead": 0.077,
@@ -56560,9 +56603,9 @@
       "output": 1.2
     },
     "vercel-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1214": {
-      "cacheRead": 0.0135,
+      "cacheRead": 0.018,
       "input": 0.034,
-      "output": 0.6
+      "output": 0.75
     },
     "vercel-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1214:batch": {
       "cacheRead": 0.002,
@@ -56901,9 +56944,8 @@
       "output": 0.15
     },
     "vercel-ai-gateway/openrouter/google/gemma-3-27b-it": {
-      "cacheRead": 0.04,
       "input": 0.08,
-      "output": 0.44999999999999996
+      "output": 0.16
     },
     "vercel-ai-gateway/openrouter/google/gemma-3-4b-it": {
       "input": 0.049999999999999996,
@@ -57031,6 +57073,11 @@
       "cacheRead": 0.002,
       "input": 0.07,
       "output": 0.35
+    },
+    "vercel-ai-gateway/openrouter/meta/muse-glimmer-1.5": {
+      "cacheRead": 0.04,
+      "input": 0.3,
+      "output": 1.2
     },
     "vercel-ai-gateway/openrouter/meta/muse-glimmer-30b": {
       "cacheRead": 0.04,
@@ -59121,9 +59168,9 @@
       "output": 3.04
     },
     "vercel-ai-gateway/openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.09999999999999999,
-      "input": 0.111,
-      "output": 0.8350000000000001
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999
     },
     "vercel-ai-gateway/openrouter/qwen/qwen3.6-flash": {
       "cacheWrite": 0.234375,
@@ -59300,6 +59347,11 @@
     "vercel-ai-gateway/openrouter/qwen/qwen4-35b-a3b": {
       "input": 0.02,
       "output": 0.15
+    },
+    "vercel-ai-gateway/openrouter/qwen/qwen4-35b-a3b:batch": {
+      "cacheRead": 0.002,
+      "input": 0.03,
+      "output": 0.18
     },
     "vercel-ai-gateway/openrouter/qwen/qwen4-35b-a3b:tee": {
       "cacheRead": 0.00145,
@@ -71089,7 +71141,7 @@
           "reasoning": true
         },
         {
-          "contextWindow": 1048576,
+          "contextWindow": 770000,
           "cost": {
             "cacheRead": 0.2,
             "cacheWrite": 0,
@@ -71101,7 +71153,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 943718,
+          "maxTokens": 693000,
           "name": "MoonshotAI: Kimi Pro Latest",
           "reasoning": true
         },
@@ -72030,18 +72082,18 @@
           "reasoning": false
         },
         {
-          "contextWindow": 163840,
+          "contextWindow": 128000,
           "cost": {
             "cacheRead": 0,
             "cacheWrite": 0,
-            "input": 0.32,
-            "output": 0.89
+            "input": 0.2574,
+            "output": 1.0287
           },
           "id": "deepseek/deepseek-chat",
           "input": [
             "text"
           ],
-          "maxTokens": 16384,
+          "maxTokens": 16000,
           "name": "DeepSeek Chat",
           "reasoning": false
         },
@@ -72839,17 +72891,17 @@
         {
           "contextWindow": 131072,
           "cost": {
-            "cacheRead": 0.04,
+            "cacheRead": 0,
             "cacheWrite": 0,
             "input": 0.08,
-            "output": 0.45
+            "output": 0.16
           },
           "id": "google/gemma-3-27b-it",
           "input": [
             "text",
             "image"
           ],
-          "maxTokens": 131072,
+          "maxTokens": 16384,
           "name": "Gemma 3 27B IT",
           "reasoning": false
         },
@@ -74076,7 +74128,7 @@
           "reasoning": true
         },
         {
-          "contextWindow": 1048576,
+          "contextWindow": 770000,
           "cost": {
             "cacheRead": 0.2,
             "cacheWrite": 0,
@@ -74088,7 +74140,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 1048576,
+          "maxTokens": 770000,
           "name": "MoonshotAI: Kimi K3.1 Pro",
           "reasoning": true
         },
@@ -75819,6 +75871,32 @@
           "reasoning": true
         },
         {
+          "contextWindow": 1048576,
+          "cost": {
+            "cacheRead": 0.01,
+            "cacheWrite": 0,
+            "input": 0.1,
+            "output": 0.4
+          },
+          "id": "prime-intellect/intellect-4",
+          "input": [
+            "text"
+          ],
+          "maxTokens": 131072,
+          "name": "Prime Intellect: INTELLECT-4",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 1048576,
+          "id": "prime-intellect/intellect-4:free",
+          "input": [
+            "text"
+          ],
+          "maxTokens": 131072,
+          "name": "Prime Intellect: INTELLECT-4 (free)",
+          "reasoning": true
+        },
+        {
           "contextWindow": 262144,
           "cost": {
             "cacheRead": 0.0375,
@@ -77373,7 +77451,7 @@
           "reasoning": true
         },
         {
-          "contextWindow": 131072,
+          "contextWindow": 128000,
           "cost": {
             "cacheRead": 0.11,
             "cacheWrite": 0,
@@ -77384,7 +77462,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 98304,
+          "maxTokens": 96000,
           "name": "GLM-4.5",
           "reasoning": true
         },
@@ -77405,7 +77483,7 @@
           "reasoning": true
         },
         {
-          "contextWindow": 65536,
+          "contextWindow": 66000,
           "cost": {
             "cacheRead": 0.11,
             "cacheWrite": 0,
@@ -77417,7 +77495,7 @@
             "text",
             "image"
           ],
-          "maxTokens": 16384,
+          "maxTokens": 16000,
           "name": "GLM-4.5V",
           "reasoning": true
         },
@@ -77457,7 +77535,7 @@
         {
           "contextWindow": 202752,
           "cost": {
-            "cacheRead": 0.11,
+            "cacheRead": 0.08,
             "cacheWrite": 0,
             "input": 0.6,
             "output": 2.2
@@ -77503,9 +77581,9 @@
           "reasoning": true
         },
         {
-          "contextWindow": 202752,
+          "contextWindow": 198000,
           "cost": {
-            "cacheRead": 0.2,
+            "cacheRead": 0.12,
             "cacheWrite": 0,
             "input": 1,
             "output": 3.2
@@ -77514,12 +77592,12 @@
           "input": [
             "text"
           ],
-          "maxTokens": 131072,
+          "maxTokens": 128000,
           "name": "GLM-5",
           "reasoning": true
         },
         {
-          "contextWindow": 202752,
+          "contextWindow": 202800,
           "cost": {
             "cacheRead": 0.24,
             "cacheWrite": 0,
@@ -77530,7 +77608,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 131072,
+          "maxTokens": 131100,
           "name": "GLM-5-Turbo",
           "reasoning": true
         },
@@ -77546,7 +77624,7 @@
           "input": [
             "text"
           ],
-          "maxTokens": 131072,
+          "maxTokens": 65535,
           "name": "GLM-5.1",
           "reasoning": true
         },
@@ -88355,18 +88433,6 @@
         },
         {
           "contextWindow": 200000,
-          "id": "z-ai-glm-5-turbo",
-          "input": [
-            "text"
-          ],
-          "maxTokens": 32768,
-          "name": "GLM 5 Turbo",
-          "reasoning": true,
-          "status": "deprecated",
-          "statusReason": "venice no longer lists this model in its public model inventory."
-        },
-        {
-          "contextWindow": 200000,
           "cost": {
             "cacheRead": 0.3,
             "cacheWrite": 0,
@@ -95731,5 +95797,5 @@
     }
   },
   "schemaVersion": 1,
-  "sourceCommit": "35e6f9d443786fcf16e34cfbca013d99bc1eb2d7"
+  "sourceCommit": "4ff6f79f34d70252cb174dd1a3a88010a4015fbf"
 }

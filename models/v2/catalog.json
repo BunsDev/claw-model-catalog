@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797755302321,
+  "generatedAt": 1797769829696,
   "models": [
     {
       "id": "abliterated-model",
@@ -40853,6 +40853,12 @@
       "output": 0,
       "source": "openCode"
     },
+    "opencode/hy4": {
+      "cacheRead": 0.042,
+      "input": 0.834,
+      "output": 2.501,
+      "source": "openCode"
+    },
     "opencode/hy4-flash-free": {
       "input": 0,
       "output": 0,
@@ -41019,6 +41025,13 @@
       "output": 0,
       "source": "openCode"
     },
+    "opencode/minimax-m3.1-flash": {
+      "cacheRead": 0.015,
+      "cacheWrite": 0.15,
+      "input": 0.15,
+      "output": 0.6,
+      "source": "openCode"
+    },
     "opencode/minimax-m3.1-flash-free": {
       "input": 0,
       "output": 0,
@@ -41109,6 +41122,12 @@
     "opencode/nemotron-3.5-lightning-free": {
       "input": 0,
       "output": 0,
+      "source": "openCode"
+    },
+    "opencode/nemotron-3.5-super-vl": {
+      "cacheRead": 0.02,
+      "input": 0.15,
+      "output": 0.5,
       "source": "openCode"
     },
     "opencode/nemotron-3.5-super-vl-free": {
@@ -41541,9 +41560,9 @@
       "source": "openRouter"
     },
     "openrouter/amazon/ergo-1.0": {
-      "cacheRead": 0.025740000000000002,
-      "input": 0.78,
-      "output": 2.34,
+      "cacheRead": 0.03,
+      "input": 1,
+      "output": 3,
       "source": "openRouter"
     },
     "openrouter/amazon/ergo-1.0:batch": {
@@ -42820,8 +42839,9 @@
       "source": "openRouter"
     },
     "openrouter/moonshotai/kimi-k2.5": {
-      "input": 0.6,
-      "output": 3,
+      "cacheRead": 0.15,
+      "input": 0.5,
+      "output": 2.5,
       "source": "openRouter"
     },
     "openrouter/moonshotai/kimi-k2.6": {
@@ -44803,9 +44823,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-35b-a3b": {
-      "cacheRead": 0.0325,
-      "input": 0.065,
-      "output": 0.75,
+      "cacheRead": 0.049999999999999996,
+      "input": 0.15,
+      "output": 1,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-397b-a17b": {
@@ -44815,9 +44835,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.039,
-      "input": 0.043000000000000003,
-      "output": 0.063,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -44891,9 +44911,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.105,
-      "input": 0.117,
-      "output": 0.878,
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {
@@ -47301,7 +47321,7 @@
     }
   },
   "schemaVersion": 2,
-  "sourceCommit": "57fa28d56a6b28d358ad5d4b02e1c370a858b256",
+  "sourceCommit": "681714d735597d65a109822a0c5a409b72b1c1da",
   "upstreamPricing": {
     "alibaba/deepseek-v4-flash-0731": {
       "cacheRead": 0.044,
@@ -53556,9 +53576,9 @@
       "source": "modelsDev"
     },
     "huggingface/Amazon-FMR/Ergo": {
-      "cacheRead": 0.02574,
-      "input": 0.78,
-      "output": 2.34,
+      "cacheRead": 0.0297,
+      "input": 0.9,
+      "output": 2.7,
       "source": "modelsDev"
     },
     "huggingface/ByteDance-Seed/UI-TARS-1.5-7B": {
@@ -54146,8 +54166,8 @@
       "source": "modelsDev"
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-      "cacheRead": 0.0028,
-      "input": 0.14,
+      "cacheRead": 0.06,
+      "input": 0.35,
       "output": 0.28,
       "source": "modelsDev"
     },
@@ -57400,9 +57420,9 @@
       "source": "openRouter"
     },
     "openrouter/amazon/ergo-1.0": {
-      "cacheRead": 0.025740000000000002,
-      "input": 0.78,
-      "output": 2.34,
+      "cacheRead": 0.03,
+      "input": 1,
+      "output": 3,
       "source": "openRouter"
     },
     "openrouter/amazon/ergo-1.0:batch": {
@@ -58679,8 +58699,9 @@
       "source": "openRouter"
     },
     "openrouter/moonshotai/kimi-k2.5": {
-      "input": 0.6,
-      "output": 3,
+      "cacheRead": 0.15,
+      "input": 0.5,
+      "output": 2.5,
       "source": "openRouter"
     },
     "openrouter/moonshotai/kimi-k2.6": {
@@ -60662,9 +60683,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-35b-a3b": {
-      "cacheRead": 0.0325,
-      "input": 0.065,
-      "output": 0.75,
+      "cacheRead": 0.049999999999999996,
+      "input": 0.15,
+      "output": 1,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-397b-a17b": {
@@ -60674,9 +60695,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.039,
-      "input": 0.043000000000000003,
-      "output": 0.063,
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
@@ -60750,9 +60771,9 @@
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.105,
-      "input": 0.117,
-      "output": 0.878,
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999,
       "source": "openRouter"
     },
     "openrouter/qwen/qwen3.6-flash": {

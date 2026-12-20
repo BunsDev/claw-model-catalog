@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797755302321,
+  "generatedAt": 1797769829696,
   "minVersion": "2026.7.0",
   "pricing": {
     "alibaba/deepseek-v4-flash-0731": {
@@ -7977,9 +7977,9 @@
       "output": 4
     },
     "cloudflare-ai-gateway/huggingface/Amazon-FMR/Ergo": {
-      "cacheRead": 0.02574,
-      "input": 0.78,
-      "output": 2.34
+      "cacheRead": 0.0297,
+      "input": 0.9,
+      "output": 2.7
     },
     "cloudflare-ai-gateway/huggingface/ByteDance-Seed/UI-TARS-1.5-7B": {
       "cacheRead": 0.1,
@@ -8461,8 +8461,8 @@
       "output": 1
     },
     "cloudflare-ai-gateway/huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-      "cacheRead": 0.0028,
-      "input": 0.14,
+      "cacheRead": 0.06,
+      "input": 0.35,
       "output": 0.28
     },
     "cloudflare-ai-gateway/huggingface/XiaomiMiMo/MiMo-V2.6-Pro-RL": {
@@ -11226,9 +11226,9 @@
       "output": 1.5999999999999999
     },
     "cloudflare-ai-gateway/openrouter/amazon/ergo-1.0": {
-      "cacheRead": 0.025740000000000002,
-      "input": 0.78,
-      "output": 2.34
+      "cacheRead": 0.03,
+      "input": 1,
+      "output": 3
     },
     "cloudflare-ai-gateway/openrouter/amazon/ergo-1.0:batch": {
       "cacheRead": 0.015,
@@ -12321,8 +12321,9 @@
       "output": 0.3
     },
     "cloudflare-ai-gateway/openrouter/moonshotai/kimi-k2.5": {
-      "input": 0.6,
-      "output": 3
+      "cacheRead": 0.15,
+      "input": 0.5,
+      "output": 2.5
     },
     "cloudflare-ai-gateway/openrouter/moonshotai/kimi-k2.6": {
       "cacheRead": 0.15,
@@ -14162,9 +14163,9 @@
       "output": 1.88
     },
     "cloudflare-ai-gateway/openrouter/qwen/qwen3.5-35b-a3b": {
-      "cacheRead": 0.0325,
-      "input": 0.065,
-      "output": 0.75
+      "cacheRead": 0.049999999999999996,
+      "input": 0.15,
+      "output": 1
     },
     "cloudflare-ai-gateway/openrouter/qwen/qwen3.5-397b-a17b": {
       "cacheRead": 0.22,
@@ -14172,9 +14173,9 @@
       "output": 3
     },
     "cloudflare-ai-gateway/openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.039,
-      "input": 0.043000000000000003,
-      "output": 0.063
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125
     },
     "cloudflare-ai-gateway/openrouter/qwen/qwen3.5-flash-02-23": {
       "input": 0.065,
@@ -14242,9 +14243,9 @@
       "output": 3.04
     },
     "cloudflare-ai-gateway/openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.105,
-      "input": 0.117,
-      "output": 0.878
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999
     },
     "cloudflare-ai-gateway/openrouter/qwen/qwen3.6-flash": {
       "cacheWrite": 0.234375,
@@ -21847,9 +21848,9 @@
       "output": 0.04
     },
     "huggingface/Amazon-FMR/Ergo": {
-      "cacheRead": 0.02574,
-      "input": 0.78,
-      "output": 2.34
+      "cacheRead": 0.0297,
+      "input": 0.9,
+      "output": 2.7
     },
     "huggingface/ByteDance-Seed/UI-TARS-1.5-7B": {
       "cacheRead": 0.1,
@@ -22321,8 +22322,8 @@
       "output": 1
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-      "cacheRead": 0.0028,
-      "input": 0.14,
+      "cacheRead": 0.06,
+      "input": 0.35,
       "output": 0.28
     },
     "huggingface/XiaomiMiMo/MiMo-V2.6-Pro-RL": {
@@ -27641,9 +27642,9 @@
       "output": 0.11
     },
     "kilocode/huggingface/Amazon-FMR/Ergo": {
-      "cacheRead": 0.02574,
-      "input": 0.78,
-      "output": 2.34
+      "cacheRead": 0.0297,
+      "input": 0.9,
+      "output": 2.7
     },
     "kilocode/huggingface/ByteDance-Seed/UI-TARS-1.5-7B": {
       "cacheRead": 0.1,
@@ -28125,8 +28126,8 @@
       "output": 1
     },
     "kilocode/huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-      "cacheRead": 0.0028,
-      "input": 0.14,
+      "cacheRead": 0.06,
+      "input": 0.35,
       "output": 0.28
     },
     "kilocode/huggingface/XiaomiMiMo/MiMo-V2.6-Pro-RL": {
@@ -30427,9 +30428,9 @@
       "output": 1.5999999999999999
     },
     "kilocode/openrouter/amazon/ergo-1.0": {
-      "cacheRead": 0.025740000000000002,
-      "input": 0.78,
-      "output": 2.34
+      "cacheRead": 0.03,
+      "input": 1,
+      "output": 3
     },
     "kilocode/openrouter/amazon/ergo-1.0:batch": {
       "cacheRead": 0.015,
@@ -31522,8 +31523,9 @@
       "output": 0.3
     },
     "kilocode/openrouter/moonshotai/kimi-k2.5": {
-      "input": 0.6,
-      "output": 3
+      "cacheRead": 0.15,
+      "input": 0.5,
+      "output": 2.5
     },
     "kilocode/openrouter/moonshotai/kimi-k2.6": {
       "cacheRead": 0.15,
@@ -33363,9 +33365,9 @@
       "output": 1.88
     },
     "kilocode/openrouter/qwen/qwen3.5-35b-a3b": {
-      "cacheRead": 0.0325,
-      "input": 0.065,
-      "output": 0.75
+      "cacheRead": 0.049999999999999996,
+      "input": 0.15,
+      "output": 1
     },
     "kilocode/openrouter/qwen/qwen3.5-397b-a17b": {
       "cacheRead": 0.22,
@@ -33373,9 +33375,9 @@
       "output": 3
     },
     "kilocode/openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.039,
-      "input": 0.043000000000000003,
-      "output": 0.063
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125
     },
     "kilocode/openrouter/qwen/qwen3.5-flash-02-23": {
       "input": 0.065,
@@ -33443,9 +33445,9 @@
       "output": 3.04
     },
     "kilocode/openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.105,
-      "input": 0.117,
-      "output": 0.878
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999
     },
     "kilocode/openrouter/qwen/qwen3.6-flash": {
       "cacheWrite": 0.234375,
@@ -40545,6 +40547,11 @@
       "input": 0,
       "output": 0
     },
+    "opencode/hy4": {
+      "cacheRead": 0.042,
+      "input": 0.834,
+      "output": 2.501
+    },
     "opencode/hy4-flash-free": {
       "input": 0,
       "output": 0
@@ -40680,6 +40687,12 @@
       "input": 0,
       "output": 0
     },
+    "opencode/minimax-m3.1-flash": {
+      "cacheRead": 0.015,
+      "cacheWrite": 0.15,
+      "input": 0.15,
+      "output": 0.6
+    },
     "opencode/minimax-m3.1-flash-free": {
       "input": 0,
       "output": 0
@@ -40758,6 +40771,11 @@
     "opencode/nemotron-3.5-lightning-free": {
       "input": 0,
       "output": 0
+    },
+    "opencode/nemotron-3.5-super-vl": {
+      "cacheRead": 0.02,
+      "input": 0.15,
+      "output": 0.5
     },
     "opencode/nemotron-3.5-super-vl-free": {
       "input": 0,
@@ -41138,9 +41156,9 @@
       "output": 1.5999999999999999
     },
     "openrouter/amazon/ergo-1.0": {
-      "cacheRead": 0.025740000000000002,
-      "input": 0.78,
-      "output": 2.34
+      "cacheRead": 0.03,
+      "input": 1,
+      "output": 3
     },
     "openrouter/amazon/ergo-1.0:batch": {
       "cacheRead": 0.015,
@@ -42233,8 +42251,9 @@
       "output": 0.3
     },
     "openrouter/moonshotai/kimi-k2.5": {
-      "input": 0.6,
-      "output": 3
+      "cacheRead": 0.15,
+      "input": 0.5,
+      "output": 2.5
     },
     "openrouter/moonshotai/kimi-k2.6": {
       "cacheRead": 0.15,
@@ -44074,9 +44093,9 @@
       "output": 1.88
     },
     "openrouter/qwen/qwen3.5-35b-a3b": {
-      "cacheRead": 0.0325,
-      "input": 0.065,
-      "output": 0.75
+      "cacheRead": 0.049999999999999996,
+      "input": 0.15,
+      "output": 1
     },
     "openrouter/qwen/qwen3.5-397b-a17b": {
       "cacheRead": 0.22,
@@ -44084,9 +44103,9 @@
       "output": 3
     },
     "openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.039,
-      "input": 0.043000000000000003,
-      "output": 0.063
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125
     },
     "openrouter/qwen/qwen3.5-flash-02-23": {
       "input": 0.065,
@@ -44154,9 +44173,9 @@
       "output": 3.04
     },
     "openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.105,
-      "input": 0.117,
-      "output": 0.878
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999
     },
     "openrouter/qwen/qwen3.6-flash": {
       "cacheWrite": 0.234375,
@@ -53413,9 +53432,9 @@
       "output": 4
     },
     "vercel-ai-gateway/huggingface/Amazon-FMR/Ergo": {
-      "cacheRead": 0.02574,
-      "input": 0.78,
-      "output": 2.34
+      "cacheRead": 0.0297,
+      "input": 0.9,
+      "output": 2.7
     },
     "vercel-ai-gateway/huggingface/ByteDance-Seed/UI-TARS-1.5-7B": {
       "cacheRead": 0.1,
@@ -53897,8 +53916,8 @@
       "output": 1
     },
     "vercel-ai-gateway/huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL": {
-      "cacheRead": 0.0028,
-      "input": 0.14,
+      "cacheRead": 0.06,
+      "input": 0.35,
       "output": 0.28
     },
     "vercel-ai-gateway/huggingface/XiaomiMiMo/MiMo-V2.6-Pro-RL": {
@@ -56195,9 +56214,9 @@
       "output": 1.5999999999999999
     },
     "vercel-ai-gateway/openrouter/amazon/ergo-1.0": {
-      "cacheRead": 0.025740000000000002,
-      "input": 0.78,
-      "output": 2.34
+      "cacheRead": 0.03,
+      "input": 1,
+      "output": 3
     },
     "vercel-ai-gateway/openrouter/amazon/ergo-1.0:batch": {
       "cacheRead": 0.015,
@@ -57290,8 +57309,9 @@
       "output": 0.3
     },
     "vercel-ai-gateway/openrouter/moonshotai/kimi-k2.5": {
-      "input": 0.6,
-      "output": 3
+      "cacheRead": 0.15,
+      "input": 0.5,
+      "output": 2.5
     },
     "vercel-ai-gateway/openrouter/moonshotai/kimi-k2.6": {
       "cacheRead": 0.15,
@@ -59131,9 +59151,9 @@
       "output": 1.88
     },
     "vercel-ai-gateway/openrouter/qwen/qwen3.5-35b-a3b": {
-      "cacheRead": 0.0325,
-      "input": 0.065,
-      "output": 0.75
+      "cacheRead": 0.049999999999999996,
+      "input": 0.15,
+      "output": 1
     },
     "vercel-ai-gateway/openrouter/qwen/qwen3.5-397b-a17b": {
       "cacheRead": 0.22,
@@ -59141,9 +59161,9 @@
       "output": 3
     },
     "vercel-ai-gateway/openrouter/qwen/qwen3.5-9b": {
-      "cacheRead": 0.039,
-      "input": 0.043000000000000003,
-      "output": 0.063
+      "cacheRead": 0.0765,
+      "input": 0.08499999999999999,
+      "output": 0.125
     },
     "vercel-ai-gateway/openrouter/qwen/qwen3.5-flash-02-23": {
       "input": 0.065,
@@ -59211,9 +59231,9 @@
       "output": 3.04
     },
     "vercel-ai-gateway/openrouter/qwen/qwen3.6-35b-a3b": {
-      "cacheRead": 0.105,
-      "input": 0.117,
-      "output": 0.878
+      "cacheRead": 0.108,
+      "input": 0.12,
+      "output": 0.8999999999999999
     },
     "vercel-ai-gateway/openrouter/qwen/qwen3.6-flash": {
       "cacheWrite": 0.234375,
@@ -95804,5 +95824,5 @@
     }
   },
   "schemaVersion": 1,
-  "sourceCommit": "57fa28d56a6b28d358ad5d4b02e1c370a858b256"
+  "sourceCommit": "681714d735597d65a109822a0c5a409b72b1c1da"
 }

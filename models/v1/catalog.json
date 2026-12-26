@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798273645113,
+  "generatedAt": 1798288174511,
   "minVersion": "2026.7.0",
   "pricing": {
     "abliteration-ai/abliterated-model": {
@@ -12022,9 +12022,9 @@
       "output": 3.9600000000000004
     },
     "cloudflare-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.002,
-      "input": 0.13,
-      "output": 0.59
+      "cacheRead": 0.018,
+      "input": 0.049999999999999996,
+      "output": 0.24
     },
     "cloudflare-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1017": {
       "cacheRead": 0.0025,
@@ -14462,8 +14462,7 @@
       "output": 0.5
     },
     "cloudflare-ai-gateway/openrouter/qwen/qwen3-30b-a3b-instruct-2507": {
-      "cacheRead": 0.09999999999999999,
-      "input": 0.09999999999999999,
+      "input": 0.09,
       "output": 0.3
     },
     "cloudflare-ai-gateway/openrouter/qwen/qwen3-32b": {
@@ -31673,9 +31672,9 @@
       "output": 3.9600000000000004
     },
     "kilocode/openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.002,
-      "input": 0.13,
-      "output": 0.59
+      "cacheRead": 0.018,
+      "input": 0.049999999999999996,
+      "output": 0.24
     },
     "kilocode/openrouter/deepseek/deepseek-v4.1-flash-1017": {
       "cacheRead": 0.0025,
@@ -34113,8 +34112,7 @@
       "output": 0.5
     },
     "kilocode/openrouter/qwen/qwen3-30b-a3b-instruct-2507": {
-      "cacheRead": 0.09999999999999999,
-      "input": 0.09999999999999999,
+      "input": 0.09,
       "output": 0.3
     },
     "kilocode/openrouter/qwen/qwen3-32b": {
@@ -42593,9 +42591,9 @@
       "output": 3.9600000000000004
     },
     "openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.002,
-      "input": 0.13,
-      "output": 0.59
+      "cacheRead": 0.018,
+      "input": 0.049999999999999996,
+      "output": 0.24
     },
     "openrouter/deepseek/deepseek-v4.1-flash-1017": {
       "cacheRead": 0.0025,
@@ -45033,8 +45031,7 @@
       "output": 0.5
     },
     "openrouter/qwen/qwen3-30b-a3b-instruct-2507": {
-      "cacheRead": 0.09999999999999999,
-      "input": 0.09999999999999999,
+      "input": 0.09,
       "output": 0.3
     },
     "openrouter/qwen/qwen3-32b": {
@@ -58008,9 +58005,9 @@
       "output": 3.9600000000000004
     },
     "vercel-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash": {
-      "cacheRead": 0.002,
-      "input": 0.13,
-      "output": 0.59
+      "cacheRead": 0.018,
+      "input": 0.049999999999999996,
+      "output": 0.24
     },
     "vercel-ai-gateway/openrouter/deepseek/deepseek-v4.1-flash-1017": {
       "cacheRead": 0.0025,
@@ -60448,8 +60445,7 @@
       "output": 0.5
     },
     "vercel-ai-gateway/openrouter/qwen/qwen3-30b-a3b-instruct-2507": {
-      "cacheRead": 0.09999999999999999,
-      "input": 0.09999999999999999,
+      "input": 0.09,
       "output": 0.3
     },
     "vercel-ai-gateway/openrouter/qwen/qwen3-32b": {
@@ -98769,5 +98765,5 @@
     }
   },
   "schemaVersion": 1,
-  "sourceCommit": "5c4564466f9d91a6a979215310ab044921de3eb7"
+  "sourceCommit": "006622e17302ad25b8708dc0c566b7313546a67a"
 }
